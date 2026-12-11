@@ -1,78 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>CECS App</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Segoe UI', sans-serif;
-      background: #f5f7fa;
-      color: #333;
-    }
-    header {
-      background: #4285F4;
-      color: white;
-      padding: 20px 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    header h1 { font-size: 24px; }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 20px;
-      font-size: 15px;
-    }
-    nav a:hover { text-decoration: underline; }
-    .hero {
-      text-align: center;
-      padding: 80px 20px;
-    }
-    .hero h2 { font-size: 36px; margin-bottom: 16px; color: #4285F4; }
-    .hero p { font-size: 18px; color: #555; max-width: 600px; margin: 0 auto 30px; }
-    .btn {
-      background: #4285F4;
-      color: white;
-      padding: 12px 30px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-size: 16px;
-    }
-    .btn:hover { background: #3367d6; }
-    footer {
-      text-align: center;
-      padding: 20px;
-      font-size: 13px;
-      color: #999;
-      border-top: 1px solid #ddd;
-      margin-top: 60px;
-    }
-    footer a { color: #4285F4; text-decoration: none; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CECS App — Legal</title>
+<style>
+  :root{--ink:#15303c;--teal:#0c7c74;--muted:#51677a;--line:#e1e8e5;--bg:#f7faf9}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",Tahoma,Arial,sans-serif}
+  .wrap{max-width:820px;margin:0 auto;background:#fff;padding:48px 40px 60px;min-height:100vh}
+  header{border-bottom:3px solid var(--teal);padding-bottom:16px;margin-bottom:8px}
+  .logo{font-size:34px;font-weight:850;letter-spacing:3px;color:var(--teal)}
+  h1{font-size:22px;margin:14px 0 2px}
+  p{font-size:15px}
+  .muted{color:var(--muted)}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}
+  .card{display:block;border:1px solid var(--line);border-radius:10px;padding:18px 20px;text-decoration:none;color:var(--ink);transition:border-color .15s}
+  .card:hover{border-color:var(--teal)}
+  .card b{color:var(--teal);font-size:16px}
+  .card span{display:block;color:var(--muted);font-size:13.5px;margin-top:4px}
+  footer{margin-top:40px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px}
+  @media (max-width:600px){.wrap{padding:28px 20px 44px}.cards{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-
+<div class="wrap">
   <header>
-    <h1>CECS App</h1>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Service</a>
-    </nav>
+    <div class="logo">CECS</div>
+    <h1>CECS App — Legal</h1>
+    <p class="muted">Central Exhibit Control System — companion application by Heen Systems.</p>
   </header>
 
-  <div class="hero">
-    <h2>Welcome to CECS App</h2>
-    <p>This is my application. It is safe, secure, and designed with your privacy in mind.</p>
-    <a href="privacy.html" class="btn">Read Our Privacy Policy</a>
+  <p>CECS is a companion app for an on-site exhibit control system. It connects only to your own CECS
+  control server on your local network to switch exhibit equipment on and off and view status.</p>
+
+  <div class="cards">
+    <a class="card" href="privacy.html"><b>Privacy Policy →</b><span>How the app handles information (short version: it collects nothing).</span></a>
+    <a class="card" href="terms.html"><b>Terms of Service →</b><span>The terms that apply when you use the app.</span></a>
   </div>
 
   <footer>
-    <p>&copy; 2026 CECS App. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+    © 2026 Rongitsaraburi Ltd Partnership (Heen Systems) · Contact: thaisolar@gmail.com · +66 81 400 3243
   </footer>
-
+</div>
 </body>
 </html>
